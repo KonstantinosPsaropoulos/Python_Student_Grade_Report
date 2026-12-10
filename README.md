@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Αναφορά Βαθμών Εκπαιδευόμενου (`student_grade_report.py`)
 
 Πρόγραμμα σε **Python** που συλλέγει τέσσερις βαθμούς εκπαιδευόμενου (με έλεγχο εγκυρότητας από `0` έως `20`), υπολογίζει στατιστικά στοιχεία και εμφανίζει αναλυτική κάρτα αποτελεσμάτων.
@@ -37,4 +36,3 @@
 =======
 # Python_Student_Grade_Report
 Python grade report script with input validation (0–20), list stats (average, min, max), and conditional pass/excellence logic.
->>>>>>> 1955a09254ab3654a5b5a14d370501d6c12192ad
